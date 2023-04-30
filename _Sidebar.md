@@ -6,8 +6,8 @@
 * [Estrategia #2](https://uniandes-my.sharepoint.com/:b:/g/personal/s_nader21_uniandes_edu_co/Ecpu0yLTJahJucRGTsUVzNkB_2n1gby9zIWnR4vnVungeg?e=G7yiwi) 
 ---------
 #### Entrega semana 4
-* [Estrategia #1]() 
-* [Estrategia #2]() 
-* [Justificación]() 
-* [Pros/Contras]() 
+* [Estrategia #1](https://uniandes-my.sharepoint.com/:b:/g/personal/s_nader21_uniandes_edu_co/ETWC9v99r49JsBboZErxFdUB7bd7hxdz3q4v9QGKyYgNsQ?e=BP2tbI) 
+* [Estrategia #2](https://uniandes-my.sharepoint.com/:b:/g/personal/s_nader21_uniandes_edu_co/EUoV_8FdIZVFp6zgZIfzUzcBkTbWSB-B60WidGAB3I8WCw?e=NmLMhT) 
+* [Justificación Pros/Contras](https://uniandes-my.sharepoint.com/:v:/g/personal/s_nader21_uniandes_edu_co/EVJZ13HMB6tOmLo7PPujPBABZ5eNstRh44vHNDdFaFV8SQ?e=PbcrwK) 
+ 
 
