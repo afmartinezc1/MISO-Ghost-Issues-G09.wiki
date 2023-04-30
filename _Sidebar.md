@@ -1,5 +1,5 @@
 #### Reporte de incidentes
-* [Incidentes](https://github.com/MISW-4101-Practicas/MISW4101-202311-Grupo048/wiki/Enunciado-del-proyecto)
+* [Incidentes](https://github.com/afmartinezc1/MISO-Ghost-Issues-G09/issues)
 ---------
 #### Entrega semana 3
 * [Estrategia #1](https://uniandes-my.sharepoint.com/:b:/g/personal/s_nader21_uniandes_edu_co/EQeWREVdkPJPuSx9LwPkVGoBCbnpVtSSH4Hjgts1_IX8qg?e=AKz0b0) 
