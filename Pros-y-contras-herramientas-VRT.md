@@ -1,4 +1,4 @@
-## Pros y contras generales de automatización de pruebas E2E (ya sea con Cypress o con Kraken)
+## Pros y contras generales de las herramientas VRT
 
 | Pros | Contras |
 | --- | --- |
