@@ -12,4 +12,6 @@
  ---------
 #### Entrega semana 5
 * [Pro y contras herramientas](Pros-y-contras-herramientas-de-pruebas-E2E)
-
+---
+#### Entrega semana 6
+* [Pro y contras herramientas VRT]()
