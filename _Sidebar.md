@@ -18,5 +18,5 @@
 * [Video resumen](https://uniandes-my.sharepoint.com/:v:/g/personal/s_nader21_uniandes_edu_co/EaKS-hCY6NZCnfdNZl8pIJoBF-_v65mCBS34wQ-oUdSbcw?e=nT5fFF)
 ---
 #### Entrega semana 7
-* [Estrategias de generación de datos aleatorios](Estrategias de generación de datos aleatorios)
+* [Estrategias de generación de datos aleatorios](Estrategias-de-generación-de-datos-aleatorios)
 
