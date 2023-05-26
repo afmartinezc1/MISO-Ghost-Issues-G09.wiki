@@ -19,4 +19,5 @@
 ---
 #### Entrega semana 7
 * [Estrategias de generación de datos aleatorios](Estrategias-de-generación-de-datos-aleatorios)
-
+#### Retrospectiva
+* [DAKI] (Retrospectiva-DAKI)
