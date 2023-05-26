@@ -1,0 +1,1 @@
+![image](https://github.com/afmartinezc1/MISO-Ghost-Issues-G09/assets/124009412/5207718f-5383-4b0e-bb26-d46a9a1211c1)
