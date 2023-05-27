@@ -24,5 +24,3 @@
 
 #### Entrega semana 8
 #### Inventarios de pruebas de exploración manuales
-* [Grupo1](inventario grupo1)
-* [Grupo2](inventario grupo2)
