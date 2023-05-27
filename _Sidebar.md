@@ -23,4 +23,8 @@
 * [DAKI](Retrospectiva-DAKI)
 ---
 #### Entrega semana 8
-* [Inventarios de pruebas manuales de exploración]
+* Inventarios de pruebas manuales de exploración
+[inventario-pruebas-exploratorias(G1).xlsx](https://github.com/afmartinezc1/MISO-Ghost-Issues-G09/files/11582700/inventario-pruebas-exploratorias.G1.xlsx)
+ exploración
+[inventario-pruebas-exploratorias(G1).xlsx](https://github.com/afmartinezc1/MISO-Ghost-Issues-G09/files/11582701/inventario-pruebas-exploratorias.G1.xlsx)
+
