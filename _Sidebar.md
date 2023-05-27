@@ -21,6 +21,6 @@
 * [Estrategias de generación de datos aleatorios](Estrategias-de-generación-de-datos-aleatorios)
 #### Retrospectiva
 * [DAKI](Retrospectiva-DAKI)
-
+---
 #### Entrega semana 8
 #### Inventarios de pruebas de exploración manuales
