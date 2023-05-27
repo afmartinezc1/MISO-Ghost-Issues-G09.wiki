@@ -1,3 +1,14 @@
+#### Entrega FINAL
+#### Estrategia final de pruebas
+* [Documento estrategia final de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_nader21_uniandes_edu_co/EZl-Gx-nP5RAtXSiBFuFJhUBEuJr2GLe5OX_5JX9jnQHEg?e=hSt2hT)
+#### Video estrategia final de pruebas
+* [Video estrategia final de pruebas](https://uniandes-my.sharepoint.com/:v:/g/personal/s_nader21_uniandes_edu_co/Eclad7OxDr9OkmT_aXnwCVgB20wB9own2yjNpbTuMw25jQ?e=qs0gay)
+#### Inventarios de pruebas manuales de exploración
+###### Para las pruebas manuales de exploración, tenemos dos inventarios ya que esto se trabajó en dos grupos de dos integrantes en semana1. A continuación, se muestran los dos inventario en el formato de inventario de pruebas exploratorias. 
+* [inventario-pruebas-exploratorias(Grupo1).xlsx](https://github.com/afmartinezc1/MISO-Ghost-Issues-G09/files/11582700/inventario-pruebas-exploratorias.G1.xlsx)
+
+* [inventario-pruebas-exploratorias(Grupo2).xlsx](https://github.com/afmartinezc1/MISO-Ghost-Issues-G09/files/11582703/CasosDePruebaGhost.G2.xlsx)
+---------
 #### Reporte de incidentes
 * [Incidentes](https://github.com/afmartinezc1/MISO-Ghost-Issues-G09/issues)
 ---------
@@ -22,15 +33,6 @@
 #### Retrospectiva
 * [DAKI](Retrospectiva-DAKI)
 ---
-#### Entrega semana 8
-#### Estrategia final de pruebas
-* [Documento estrategia final de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_nader21_uniandes_edu_co/EZl-Gx-nP5RAtXSiBFuFJhUBEuJr2GLe5OX_5JX9jnQHEg?e=hSt2hT)
-#### Video estrategia final de pruebas
-* [Video estrategia final de pruebas](https://uniandes-my.sharepoint.com/:v:/g/personal/s_nader21_uniandes_edu_co/Eclad7OxDr9OkmT_aXnwCVgB20wB9own2yjNpbTuMw25jQ?e=qs0gay)
-#### Inventarios de pruebas manuales de exploración
-###### Para las pruebas manuales de exploración, tenemos dos inventarios ya que esto se trabajó en dos grupos de dos integrantes en semana1. A continuación, se muestran los dos inventario en el formato de inventario de pruebas exploratorias. 
-* [inventario-pruebas-exploratorias(Grupo1).xlsx](https://github.com/afmartinezc1/MISO-Ghost-Issues-G09/files/11582700/inventario-pruebas-exploratorias.G1.xlsx)
 
-* [inventario-pruebas-exploratorias(Grupo2).xlsx](https://github.com/afmartinezc1/MISO-Ghost-Issues-G09/files/11582703/CasosDePruebaGhost.G2.xlsx)
 
 
