@@ -23,4 +23,4 @@
 * [DAKI](Retrospectiva-DAKI)
 ---
 #### Entrega semana 8
-#### Inventarios de pruebas de exploración manuales
+#### Inventarios de pruebas manuales de exploración
