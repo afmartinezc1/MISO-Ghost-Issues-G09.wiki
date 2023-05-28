@@ -1,6 +1,6 @@
 #### Entrega FINAL
 #### Estrategia final de pruebas
-* [Documento estrategia final de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_nader21_uniandes_edu_co/EZl-Gx-nP5RAtXSiBFuFJhUBEuJr2GLe5OX_5JX9jnQHEg?e=hSt2hT)
+* [Documento estrategia final de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_nader21_uniandes_edu_co/EZl-Gx-nP5RAtXSiBFuFJhUBEuJr2GLe5OX_5JX9jnQHEg?e=WQ3EdL)
 #### Video estrategia final de pruebas
 * [Video estrategia final de pruebas](https://uniandes-my.sharepoint.com/:v:/g/personal/s_nader21_uniandes_edu_co/Eclad7OxDr9OkmT_aXnwCVgB20wB9own2yjNpbTuMw25jQ?e=qs0gay)
 #### Inventarios de pruebas manuales de exploración
